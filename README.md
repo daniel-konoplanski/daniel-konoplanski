@@ -15,7 +15,7 @@ Building 4G/5G software used by over 1 billion users worldwide.
 
 ### [chronos](https://github.com/daniel-konoplanski/chronos)
 
-Windows tray app that shows the battery level of Keychron mice and keyboards on the 2.4 GHz receiver.
+Windows tray app that shows the battery level of Keychron mice and keyboards on the 2.4 GHz receiver.<br clear="left"/>
 
 Windows only shows battery for Bluetooth devices, and Keychron's own launcher can't see the keyboard at all, so this keeps both levels one hover away in the taskbar. A Rust core talks to the receiver over USB HID using read-only requests, and a small C# app shows the results.
 
@@ -36,8 +36,6 @@ Reads sensors straight from sysfs/hwmon and draws live per-second charts on a da
 
 <br clear="left"/>
 <br/>
-
-<a href="https://github.com/daniel-konoplanski/bf2_memhack_v2"><img align="left" src="assets/bf2_memhack_v2/nametags_and_maphack-rounded.png" alt="bf2_memhack_v2 nametags and maphack in-game" width="400" /></a>
 
 ### [bf2_memhack_v2](https://github.com/daniel-konoplanski/bf2_memhack_v2)
 
