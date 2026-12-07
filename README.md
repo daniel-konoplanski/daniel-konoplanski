@@ -7,13 +7,24 @@
 Building 4G/5G software used by over 1 billion users worldwide.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjUgMHoiLz48L3N2Zz4K)](https://www.linkedin.com/in/daniel-konoplanski/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/daniel_konoplanski/)
-
 </div>
 
 ## Featured work
 
-<a href="https://github.com/daniel-konoplanski/ramiel"><img align="left" src="assets/ramiel/dashboard-rounded.png" alt="Ramiel dashboard" width="400" /></a>
+<a href="https://github.com/daniel-konoplanski/chronos"><img align="left" src="assets/chronos/logo.png" alt="Chronos logo: an hourglass on a keycap" width="128" /></a>
+
+### [chronos](https://github.com/daniel-konoplanski/chronos)
+
+Windows tray app that shows the battery level of Keychron mice and keyboards on the 2.4 GHz receiver.
+
+Windows only shows battery for Bluetooth devices, and Keychron's own launcher can't see the keyboard at all, so this keeps both levels one hover away in the taskbar. A Rust core talks to the receiver over USB HID using read-only requests, and a small C# app shows the results.
+
+`Rust` `C#` `.NET` `USB HID` `QMK`
+
+<br clear="left"/>
+<br/>
+
+<a href="https://github.com/daniel-konoplanski/ramiel"><img align="left" src="assets/ramiel/logo.png" alt="Ramiel logo: a purple octahedron" width="128" /></a>
 
 ### [ramiel](https://github.com/daniel-konoplanski/ramiel)
 
@@ -22,19 +33,6 @@ Desktop hardware monitor for Linux — CPU, GPU, memory, storage, network and di
 Reads sensors straight from sysfs/hwmon and draws live per-second charts on a dashboard you arrange yourself. Actively developed, with packaged releases.
 
 `Rust` `Tauri v2` `Svelte`
-
-<br clear="left"/>
-<br/>
-
-<a href="https://github.com/daniel-konoplanski/p2p_file_transfer"><img align="left" src="assets/p2p_ft/transfer-rounded.png" alt="p2p_ft sender and receiver completing a transfer" width="400" /></a>
-
-### [p2p_ft](https://github.com/daniel-konoplanski/p2p_file_transfer)
-
-Peer-to-peer file transfer for Linux — one command on each end, no server in between.
-
-Direct TLS 1.2+ transfers over auto-generated ECDSA certificates, with chunked streaming, live progress, and an interactive approval prompt before anything touches disk.
-
-`C++23` `Boost.Asio` `OpenSSL` `Protocol Buffers`
 
 <br clear="left"/>
 <br/>
@@ -48,6 +46,17 @@ Reverse-engineering project for Battlefield 2 and its mods (Forgotten Hope 2, Pr
 An injected DLL that reads live game state out of process memory — player nametags with distance, enemy positions on the minimap — driven from an in-game menu.
 
 `C++20` `ImGui` `MinHook` `DirectX 9`
+
+<br clear="left"/>
+<br/>
+
+### [p2p_ft](https://github.com/daniel-konoplanski/p2p_file_transfer)
+
+Peer-to-peer file transfer for Linux — one command on each end, no server in between.
+
+Direct TLS 1.2+ transfers over auto-generated ECDSA certificates, with chunked streaming, live progress, and an interactive approval prompt before anything touches disk.
+
+`C++23` `Boost.Asio` `OpenSSL` `Protocol Buffers`
 
 <br clear="left"/>
 
