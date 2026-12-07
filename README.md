@@ -20,7 +20,6 @@ Windows tray app that shows the battery level of Keychron mice and keyboards on 
 Windows only shows battery for Bluetooth devices, and Keychron's own launcher can't see the keyboard at all, so this keeps both levels one hover away in the taskbar. A Rust core talks to the receiver over USB HID using read-only requests, and a small C# app shows the results.
 
 `Rust` `C#` `.NET` `USB HID` `QMK`
-
 <br clear="left"/>
 <br/>
 
@@ -33,9 +32,8 @@ Desktop hardware monitor for Linux — CPU, GPU, memory, storage, network and di
 Reads sensors straight from sysfs/hwmon and draws live per-second charts on a dashboard you arrange yourself. Actively developed, with packaged releases.
 
 `Rust` `Tauri v2` `Svelte`
-
 <br clear="left"/>
-<br/>
+</br>
 
 ### [bf2_memhack_v2](https://github.com/daniel-konoplanski/bf2_memhack_v2)
 
@@ -44,7 +42,6 @@ Reverse-engineering project for Battlefield 2 and its mods (Forgotten Hope 2, Pr
 An injected DLL that reads live game state out of process memory — player nametags with distance, enemy positions on the minimap — driven from an in-game menu.
 
 `C++20` `ImGui` `MinHook` `DirectX 9`
-
 <br clear="left"/>
 <br/>
 
@@ -55,7 +52,6 @@ Peer-to-peer file transfer for Linux — one command on each end, no server in b
 Direct TLS 1.2+ transfers over auto-generated ECDSA certificates, with chunked streaming, live progress, and an interactive approval prompt before anything touches disk.
 
 `C++23` `Boost.Asio` `OpenSSL` `Protocol Buffers`
-
 <br clear="left"/>
 
 ### More projects
